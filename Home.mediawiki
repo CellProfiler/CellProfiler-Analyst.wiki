@@ -1,4 +1,4 @@
-esources ==
+== Developer resources ==
 
 === Source code ===
 
