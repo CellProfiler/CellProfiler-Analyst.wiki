@@ -20,3 +20,14 @@ There are development lists for the CellProfiler and CellProfiler Analyst tools.
 
 * [https://groups.google.com/a/broadinstitute.org/d/forum/cellprofiler-dev cellprofiler-dev@broadinstitute.org]
 * [https://groups.google.com/a/broadinstitute.org/forum/#!forum/cpa-dev cpa-dev@broadinstitute.org]
+
+
+
+== Installation ==
+*[[CellProfiler-Analyst Developer's version installation for PC]]<br>
+*Installation instructions for compiled versions of CellProfiler-Analyst are available at [http://www.cellprofiler.org www.cellprofiler.org].
+
+== Creating/retrieving executables ==
+*[[Creating a standalone .exe on the PC]] <br>
+*Compiled, bleeding-edge versions of CellProfiler are available as [https://github.com/CellProfiler/CellProfiler/wiki/TrunkBuild| trunk builds].<br>
+*Release versions (including past versions) are available at  [http://www.cellprofiler.org www.cellprofiler.org].<br>
