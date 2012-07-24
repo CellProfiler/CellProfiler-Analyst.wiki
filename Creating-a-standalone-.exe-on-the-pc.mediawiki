@@ -1,0 +1,18 @@
+* First make sure you've fully updated CPA from GitHub.
+* Since CPA contains dependencies from CellProfiler, clone the CellProfiler repository and follow the instructions [https://github.com/CellProfiler/CellProfiler/wiki/CellProfiler-Developer's-version-installation-for-PC| here] for installing the libraries
+* Also make sure that you have installed You must have [http://www.jrsoftware.org/isinfo.php InnoSetup] and [[http://www.lfd.uci.edu/~gohlke/pythonlibs/#py2exe| py2exe].
+
+=== Build the .exe ===
+* Remove any old build/ or dist/ directories:
+ del /F build dist
+* cd to the cpa folder in the CPA folder, and run the py2exe build script:
+ python setup_py2exe.py py2exe
+** Add jvm.dll location to PATH (e.g. C:\Program Files (x86)\Java\jre6\bin\client) 
+** Add MCVCR71.dll location to PATH (e.g. C:\Program Files (x86)\Java\jre6\bin)
+* Run .\dist\cpa.exe and make sure it works. If it errors, a file 'cpa.exe.log' will appear that contains the error message.
+* Take special note of the revision # in the title bar (eg: in "CellProfiler Analyst 2.0 r8582" 8582 is the revision #). We'll need this later.
+
+=== Create the Installer ===
+* From the CPA folder, open CellProfilerAnalyst.iss in Inno Setup and edit the OutputDir field to the desired location
+* Run the Setup builder by clicking the little green arrow in Inno Setup. This will create an .exe in the output folder specified above
+* Double-clicking this file will launch an installer which will have options for installation location, whether to create desktop icons, Start Menu folders, etc
