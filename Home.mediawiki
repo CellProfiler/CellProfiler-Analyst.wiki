@@ -12,7 +12,7 @@ The source code for the CellProfiler project is hosted in Git repositories admin
 
 === Trunk Builds ===
 
-We perform regular builds of our source code for both CellProfiler and CellProfiler Analyst. They are not as heavily vetted as our releases, but are available [[TrunkBuild|here]].
+We perform regular builds of our source code for both CellProfiler and CellProfiler Analyst. They are not as heavily vetted as our releases, but are available [https://github.com/CellProfiler/CellProfiler/wiki/TrunkBuild| here].
 
 === Mailing Lists ===
 
