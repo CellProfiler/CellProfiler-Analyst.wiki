@@ -1,12 +1,10 @@
 * First make sure you've fully updated CPA from GitHub.
 * Since CPA contains dependencies from CellProfiler, clone the CellProfiler repository and follow the instructions [https://github.com/CellProfiler/CellProfiler/wiki/CellProfiler-Developer's-version-installation-for-PC| here] for installing the libraries
-* Also make sure that you have installed You must have [http://www.jrsoftware.org/isinfo.php InnoSetup] and [[http://www.lfd.uci.edu/~gohlke/pythonlibs/#py2exe| py2exe].
+* Also make sure that you have installed You must have [http://www.jrsoftware.org/isinfo.php InnoSetup] and [http://www.lfd.uci.edu/~gohlke/pythonlibs/#py2exe| py2exe].
 
 === Build the .exe ===
-* Remove any old build/ or dist/ directories:
- del /F build dist
-* cd to the cpa folder in the CPA folder, and run the py2exe build script:
- python setup_py2exe.py py2exe
+* Remove any old build/ or dist/ directories:<br><blockquote>del /F build dist</blockquote>
+* cd to the cpa folder in the CPA folder, and run the py2exe build script:<br><blockquote>python setup_py2exe.py py2exe</blockquote>
 ** Add jvm.dll location to PATH (e.g. C:\Program Files (x86)\Java\jre6\bin\client) 
 ** Add MCVCR71.dll location to PATH (e.g. C:\Program Files (x86)\Java\jre6\bin)
 * Run .\dist\cpa.exe and make sure it works. If it errors, a file 'cpa.exe.log' will appear that contains the error message.
