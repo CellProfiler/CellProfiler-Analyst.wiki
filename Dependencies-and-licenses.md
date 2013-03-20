@@ -1,0 +1,16 @@
+This is an attempt to catalog external libraries that CellProfiler Analyst depends on, together with their licenses.
+
+numpy (BSD)
+scipy (BSD)
+wx (wxWindows = slightly less restrictive than LGPL)
+wxPython (wxWindows = slightly less restrictive than LGPL)
+PIL ([BSD-like](http://www.pythonware.com/products/pil/license.htm))
+JRE (see [FAQ](https://www.java.com/en/download/faq/distribution.xml))
+Bioformats (GPL)
+ImageJ (simplified BSD)
+matplotlib ([BSD compatible](http://matplotlib.org/users/license.html)
+MySQLdb (GPL)
+sklearn (BSD)
+progressbar (LGPL and BSD)
+sqlite3 ([public domain](http://www.sqlite.org/copyright.html))
+zlib ([BSD-like](http://en.wikipedia.org/wiki/Zlib_License))
