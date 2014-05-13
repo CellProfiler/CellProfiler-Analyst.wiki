@@ -1,0 +1,13 @@
+CPA developer's version used to require CP to be installed, but it should be independent with the javabridge, etc now factored out (afaik).  Nevertheless, these notes are using my Mac (10.9) which already had CP edveleoper's version working (May 2014).
+
+* Configure virtualenv as with CP
+
+Then from within virtualenv (following instructions [here](https://github.com/CellProfiler/CellProfiler/wiki/Cellprofiler-developer%27s-version-installation-for-Mac#Starting_CellProfiler))
+* pip install javabridge
+* pip install python-bioformats
+* pip install verlib
+* pip install mock (not sure if this is strictly necessary, but it was also listed [in requirements.txt here](https://github.com/CellProfiler/CellProfiler-Analyst/blob/fa7a52a07d653134a68e28194c64f04c8886872c/requirements.txt) so I pip-installed it)
+
+Run CPA with (still from within virtualenv) 
+
+`pythonw32 ./<YOUR CPA GITHUB DIR>/CellProfiler-Analyst.py`
