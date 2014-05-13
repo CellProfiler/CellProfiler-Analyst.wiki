@@ -1,6 +1,6 @@
-CPA developer's version used to require CP to be installed, but it should be independent with the javabridge, etc now factored out (afaik).  Nevertheless, these notes are using my Mac (10.9) which already had CP edveleoper's version working (May 2014).
+CPA developer's version used to require CP to be installed, but it should be independent with the javabridge, etc now factored out (afaik).  Nevertheless, these notes are using my Mac (10.9) which already had CP develeoper's version working (May 2014).
 
-* Configure virtualenv as with CP
+* Configure virtualenv as with CP [Install Virtualenv](Install_virtualenv)
 
 Then from within virtualenv (following instructions [here](https://github.com/CellProfiler/CellProfiler/wiki/Cellprofiler-developer%27s-version-installation-for-Mac#Starting_CellProfiler))
 * pip install javabridge
