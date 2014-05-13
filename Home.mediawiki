@@ -25,6 +25,7 @@ There are development lists for the CellProfiler and CellProfiler Analyst tools.
 
 == Installation ==
 *[[CellProfiler-Analyst Developer's version installation for PC]]<br>
+*[[CellProfiler-Analyst Developer's version installation for Mac]]<br>
 *Installation instructions for compiled versions of CellProfiler-Analyst are available at [http://www.cellprofiler.org www.cellprofiler.org].
 
 == Creating/retrieving executables ==
