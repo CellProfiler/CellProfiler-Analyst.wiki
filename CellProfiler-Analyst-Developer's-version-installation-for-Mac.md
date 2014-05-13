@@ -1,4 +1,4 @@
-CPA developer's version used to require CP to be installed, but it should be independent with the javabridge, etc now factored out (afaik).  Nevertheless, these notes are using my Mac (10.9) which already had CP develeoper's version working (May 2014).
+CPA developer's version used to require CP to be installed, but it should be independent with the javabridge, etc now factored out (afaik).  Nevertheless, these notes are using my Mac (10.9) which already had CP developer's version working (May 2014).
 
 * Configure virtualenv as with CP [Install Virtualenv](Install_virtualenv)
 
