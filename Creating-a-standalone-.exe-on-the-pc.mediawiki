@@ -2,7 +2,6 @@
 * Since CPA contains dependencies from CellProfiler, clone the CellProfiler repository and follow the instructions [https://github.com/CellProfiler/CellProfiler/wiki/CellProfiler-Developer's-version-installation-for-PC| here] for installing Java, Microsoft compilers, Python and the Python libraries.
 ** Make sure that the JAVA_HOME environment variable is set
 ** In addition to the dependenices listed above, you will also need the [http://www.lfd.uci.edu/~gohlke/pythonlibs/#scikit-learn| scikit-learn] library.
-**Make sure to build CellProfiler using ''build-and-exit'' since this creates the BioFormats jar which CPA needs.
 * Also make sure that you have installed [http://www.jrsoftware.org/isinfo.php InnoSetup] and [http://www.lfd.uci.edu/~gohlke/pythonlibs/#py2exe| py2exe].
 
 === Build the .exe ===
