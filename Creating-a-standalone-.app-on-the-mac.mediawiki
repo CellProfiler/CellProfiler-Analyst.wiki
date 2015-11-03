@@ -1,4 +1,4 @@
-Note: CPA is currently not building for OSX Yosemite and higher. Please refer to our [vagrant solution](https://github.com/CellProfiler/metabolism).
+=== Note: CPA is currently not building for OSX Yosemite and higher. Please refer to our vagrant solution  (https://github.com/CellProfiler/metabolism)
 
 === Build the .app ===
 * Make sure you've updated from GitHub.
