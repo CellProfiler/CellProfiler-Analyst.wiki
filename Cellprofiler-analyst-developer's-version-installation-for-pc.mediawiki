@@ -3,6 +3,6 @@
 ** In addition to the dependenices listed above, you will also need
 *** [http://www.lfd.uci.edu/~gohlke/pythonlibs/#scikit-learn| scikit-learn] library **
 *** verlib 
-*** javabridge
-*** python-bioformats
+*** [https://github.com/CellProfiler/python-javabridge | javabridge]
+*** [https://github.com/CellProfiler/python-bioformats | python-bioformats]
 * Now you can clone the CPA repository and double-click CellProfiler-Analyst.py to start CPA.
