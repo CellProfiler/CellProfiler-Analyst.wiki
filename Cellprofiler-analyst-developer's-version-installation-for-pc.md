@@ -17,13 +17,13 @@ In addition to the dependenices listed above, you will also need:
 
 
 
-[javabridge](https://github.com/CellProfiler/python-javabridge)
+* [javabridge](https://github.com/CellProfiler/python-javabridge)
 
 `pip install javabridge`
 
 
 
-* [https://github.com/CellProfiler/python-bioformats| python-bioformats]
+* [python-bioformats](https://github.com/CellProfiler/python-bioformats)
 
 `pip install python-bioformats`
 
