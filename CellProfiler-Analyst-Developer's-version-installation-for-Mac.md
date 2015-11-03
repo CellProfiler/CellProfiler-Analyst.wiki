@@ -13,7 +13,11 @@ Then from within virtualenv (following instructions to start virtualenv [here](h
 `pip install python-bioformats`
 
 
-`pip install [verlib](https://pypi.python.org/pypi/verlib)`
+`pip install verlib 
+
+
+[verlib](https://pypi.python.org/pypi/verlib)`
+
 
 `pip install mock` (not sure if this is strictly necessary, but it was also listed [in requirements.txt here](https://github.com/CellProfiler/CellProfiler-Analyst/blob/fa7a52a07d653134a68e28194c64f04c8886872c/requirements.txt) so I pip-installed it)
 
