@@ -6,18 +6,18 @@ Follow the instructions from [https://github.com/CellProfiler/CellProfiler/wiki/
 
 In addition to the dependenices listed above, you will also need:
 
-* [http://www.lfd.uci.edu/~gohlke/pythonlibs/#scikit-learn| scikit-learn] library **
+* [scikit-learn](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scikit-learn)
 
 `pip install sklearn`
 
 
-* [https://pypi.python.org/pypi/verlib| verlib] 
+* [verlib](https://pypi.python.org/pypi/verlib)
 
 `pip install verlib`
 
 
 
-* [https://github.com/CellProfiler/python-javabridge| javabridge]
+[javabridge](https://github.com/CellProfiler/python-javabridge)
 
 `pip install javabridge`
 
