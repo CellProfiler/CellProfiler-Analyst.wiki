@@ -19,8 +19,6 @@ We perform regular builds of our source code for both CellProfiler and CellProfi
 There are development lists for the CellProfiler and CellProfiler Analyst tools. These are not high-traffic lists and are intended for discussions or questions ranging from code details to long-term plans for the projects. The mailing lists are hosted on Google Groups:
 
 * [https://groups.google.com/a/broadinstitute.org/d/forum/cellprofiler-dev cellprofiler-dev@broadinstitute.org]
-* [https://groups.google.com/a/broadinstitute.org/forum/#!forum/cpa-dev cpa-dev@broadinstitute.org]
-
 
 
 == Installation ==
