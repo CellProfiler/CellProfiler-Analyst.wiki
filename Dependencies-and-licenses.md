@@ -13,4 +13,4 @@ This is an attempt to catalog external libraries that CellProfiler Analyst depen
 - sklearn (BSD)
 - progressbar (LGPL and BSD)
 - sqlite3 ([public domain](http://www.sqlite.org/copyright.html))
-- zlib ([BSD-like](http://en.wikipedia.org/wiki/Zlib_License))
+- zlib ([license](http://en.wikipedia.org/wiki/Zlib_License))
