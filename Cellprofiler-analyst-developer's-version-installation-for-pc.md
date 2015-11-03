@@ -23,4 +23,4 @@
 `pip install python-bioformats`
 
 
-** Now you can clone the CPA repository and double-click CellProfiler-Analyst.py to start CPA.
+Now you can clone the CPA repository and double-click CellProfiler-Analyst.py to start CPA.
