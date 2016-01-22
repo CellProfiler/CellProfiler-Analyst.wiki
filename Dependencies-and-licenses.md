@@ -21,7 +21,7 @@ packages:
  - pysqlite2 (if using SQLite)
  - numpy 1.10
  - scipy 0.16
- - matplotlib 1.4.3 (for plotting functionality)
+ - seaborn 0.6 (for plotting functionality)
  - pillow 2.7
  - javabridge 1.0.11
  - python-bioformats 1.0.5
