@@ -5,6 +5,10 @@ Follow the instructions from [here](https://github.com/CellProfiler/CellProfiler
 
 
 In addition to the dependenices listed above, you will also need:
+* [seaborn](https://stanford.edu/~mwaskom/software/seaborn/)
+
+`pip install seaborn`
+
 
 * [scikit-learn](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scikit-learn)
 
