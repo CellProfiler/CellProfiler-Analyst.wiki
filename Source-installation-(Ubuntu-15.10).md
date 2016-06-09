@@ -1,6 +1,6 @@
 This procedure has been confirmed to work on a clean install of Ubuntu 15.10. First you will need to install all prerequisites of CellProfiler as outlined on the website [https://github.com/CellProfiler/CellProfiler/wiki/Source-installation-%28Ubuntu-15.10%29](CellProfiler Source installation Ubuntu 15.10). Then follow the instructions below.
 
-Install system prerequisites for CellProfiler with apt. You will have to confirm the list of installed packages:
+Install system prerequisites for CellProfiler Analyst with apt. You will have to confirm the list of installed packages:
 
 ```
 $ sudo apt-get update
@@ -39,11 +39,6 @@ $ sudo chmod -R o+w \
 Then install the remaining Python package dependencies:
 ```
 $ pip install verlib
-$ pip install javabridge
-$ pip install python-bioformats
-
-$ python setup.py install
-$ pip install --editable .
 ```
 
 Finally revoke the write permissions on the /usr/local sub-directories again:
@@ -56,7 +51,7 @@ $ sudo chmod -R o-w \
 You can then run CellProfiler Analyst, which has been installed in /opt/CellProfiler-Analyst, as a normal user. Start it via python manually:
 ```
 $ cd /opt/CellProfiler-Analyst/
-$ python CellProfiler.py
+$ python CellProfiler-Analyst.py
 ```
 
 ### Uninstalling CellProfiler Analyst and dependencies
