@@ -1,4 +1,4 @@
-This procedure has been confirmed to work on a clean install of Ubuntu 15.10. First you will need to install all prerequisites of CellProfiler as outlined on the website [https://github.com/CellProfiler/CellProfiler/wiki/Source-installation-%28Ubuntu-15.10%29](CellProfiler Source installation Ubuntu 15.10). Then follow the instructions below.
+This procedure has been confirmed to work on a clean install of Ubuntu 15.10. First you will need to install all prerequisites of CellProfiler as outlined on the website https://github.com/CellProfiler/CellProfiler/wiki/Source-installation-(Ubuntu-15.10). Then follow the instructions below.
 
 Install system prerequisites for CellProfiler Analyst with apt. You will have to confirm the list of installed packages:
 
