@@ -20,3 +20,7 @@ Then from within virtualenv (following instructions to start virtualenv [here](h
 Run CPA with (still from within virtualenv) 
 
 `pythonw32 ./<YOUR CPA GITHUB DIR>/CellProfiler-Analyst.py`
+
+#### Tweaks
+
+After installation, you might want to check the page [https://github.com/CellProfiler/CellProfiler-Analyst/wiki/CellProfiler-Analyst-Developer-Tweaks](CellProfiler Analyst Developer Tweaks) for relevant optimizations and performance tweaks.
