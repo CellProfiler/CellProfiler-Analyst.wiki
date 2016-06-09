@@ -33,3 +33,7 @@ In addition to the dependenices listed above, you will also need:
 
 
 Now you can clone the CPA repository and double-click CellProfiler-Analyst.py to start CPA.
+
+#### Tweaks
+
+After installation, you might want to check the page [https://github.com/CellProfiler/CellProfiler-Analyst/wiki/CellProfiler-Analyst-Developer-Tweaks](CellProfiler Analyst Developer Tweaks) for relevant optimizations and performance tweaks.
