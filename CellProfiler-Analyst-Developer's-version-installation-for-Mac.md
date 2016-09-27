@@ -1,4 +1,4 @@
-### Note: CPA is currently not building for OSX Yosemite and higher. Please refer to our [vagrant solution] (https://github.com/CellProfiler/metabolism).
+### Note: We also offer a [vagrant solution] (https://github.com/CellProfiler/metabolism).
 
 CPA developer's version used to require CP to be installed, but it should be independent with the javabridge, etc now factored out (afaik).  Nevertheless, these notes are using my Mac (10.9) which already had CP developer's version working (May 2014).
 
