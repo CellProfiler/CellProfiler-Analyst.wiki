@@ -1,11 +1,6 @@
 ### Note: We also offer a [vagrant solution] (https://github.com/CellProfiler/metabolism).
 
-CPA developer's version used to require CP to be installed, but it should be independent with the javabridge, etc now factored out (afaik).  Nevertheless, these notes are using my Mac (10.9) which already had CP developer's version working (May 2014).
-
-* Configure virtualenv as with CP [Install Virtualenv](https://github.com/CellProfiler/CellProfiler/wiki/Cellprofiler-developer%27s-version-installation-for-Mac#Install_virtualenv)
-
-Then from within virtualenv (following instructions to start virtualenv [here](https://github.com/CellProfiler/CellProfiler/wiki/Cellprofiler-developer%27s-version-installation-for-Mac#Starting_CellProfiler))
-
+CPA developer's version used to require CP to be installed, but it should be independent with the javabridge, etc. now factored out (afaik).  Nevertheless, these notes are using my Mac (10.9) which already had CP developer's version working (May 2014).
 
 `pip install javabridge`
 
