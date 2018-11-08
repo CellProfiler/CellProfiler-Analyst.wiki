@@ -17,7 +17,7 @@ In addition to the dependenices listed above, you will also need:
 
 * [scikit-image](https://github.com/scikit-image/scikit-image)
 
-`pip install scikit-image'
+`pip install scikit-image`
 
 
 * [verlib](https://pypi.python.org/pypi/verlib)
