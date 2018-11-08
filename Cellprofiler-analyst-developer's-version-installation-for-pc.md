@@ -15,6 +15,11 @@ In addition to the dependenices listed above, you will also need:
 `pip install sklearn`
 
 
+* [scikit-image](https://github.com/scikit-image/scikit-image)
+
+`pip install scikit-image'
+
+
 * [verlib](https://pypi.python.org/pypi/verlib)
 
 `pip install verlib`
