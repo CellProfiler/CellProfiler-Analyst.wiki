@@ -1,3 +1,10 @@
+NOTICE: This page contains build instructions for the CellProfiler-Analyst 2.0 series. For the 3.0 series, run Pyinstaller with the `.spec` files found in the /distribution folder.
+
+-----
+
+
+
+
 Note: CPA is currently not building for OSX Yosemite and higher. Please refer to our vagrant solution  (https://github.com/CellProfiler/metabolism)
 
 === Build the .app ===
