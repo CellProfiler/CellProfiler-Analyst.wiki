@@ -1,44 +1,11 @@
-A number of CPA's dependencies require CellProfiler to be installed first. 
+Installing CellProfiler Analyst from source requires Python 3.8+, which you can download [here](https://www.python.org/). You will also need [Git for Windows](https://git-scm.com/downloads).
 
+Once these are installed, open a command prompt and navigate to where you'd like to install CPA. Run `git clone https://github.com/CellProfiler/CellProfiler-Analyst.git` to download CPA.
 
-Follow the instructions from [here](https://github.com/CellProfiler/CellProfiler/wiki/Source-installation-(Windows)) on obtaining CellProfiler from our repository, installing Java, the Microsoft compilers, and Python and the associated libraries.
+Once cloning completes, we can set up the environment. `cd` into the `CellProfiler-Analyst` directory.
 
+The next step is to run `pip install numpy`, this is required before we run the main setup.
 
-In addition to the dependenices listed above, you will also need:
-* [seaborn](https://stanford.edu/~mwaskom/software/seaborn/)
+Once numpy is installed, run `pip install -e .` to install all the other dependencies.
 
-`pip install seaborn`
-
-
-* [scikit-learn](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scikit-learn)
-
-`pip install sklearn`
-
-
-* [scikit-image](https://github.com/scikit-image/scikit-image)
-
-`pip install scikit-image`
-
-
-* [verlib](https://pypi.python.org/pypi/verlib)
-
-`pip install verlib`
-
-
-
-* [javabridge](https://github.com/CellProfiler/python-javabridge)
-
-`pip install javabridge`
-
-
-
-* [python-bioformats](https://github.com/CellProfiler/python-bioformats)
-
-`pip install python-bioformats`
-
-
-Now you can clone the CPA repository and double-click CellProfiler-Analyst.py to start CPA.
-
-#### Tweaks
-
-After installation, you might want to check the page [https://github.com/CellProfiler/CellProfiler-Analyst/wiki/CellProfiler-Analyst-Developer-Tweaks](CellProfiler Analyst Developer Tweaks) for relevant optimizations and performance tweaks.
+If all worked correctly, you can start CPA by running `python CellProfiler-Analyst.py` or by double clicking that file in the explorer.
