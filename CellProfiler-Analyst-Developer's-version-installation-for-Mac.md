@@ -1,3 +1,8 @@
+NOTICE: This page contains build instructions for the CellProfiler-Analyst 2.0 series. For the 3.0 series, run Pyinstaller with the `.spec` files found in the /distribution folder.
+
+-----
+
+
 ### Note: We also offer a [vagrant solution] (https://github.com/CellProfiler/metabolism).
 
 CPA developer's version used to require CP to be installed, but it should be independent with the javabridge, etc. now factored out (afaik).  Nevertheless, these notes are using my Mac (10.9) which already had CP developer's version working (May 2014).
