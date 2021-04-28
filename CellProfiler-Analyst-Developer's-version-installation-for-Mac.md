@@ -1,7 +1,3 @@
-NOTICE: This page contains build instructions for the CellProfiler-Analyst 2.0 series. For the 3.0 series, run Pyinstaller with the `.spec` files found in the /distribution folder.
-
------
-
 
 ### Note: We also offer a [vagrant solution] (https://github.com/CellProfiler/metabolism).
 
