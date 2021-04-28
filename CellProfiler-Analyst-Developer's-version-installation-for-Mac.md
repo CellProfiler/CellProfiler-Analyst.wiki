@@ -1,3 +1,5 @@
+# The instructions here are for CPA2 only.  CPA3 installation instructions are in progress.
+
 
 ### Note: We also offer a [vagrant solution] (https://github.com/CellProfiler/metabolism).
 
