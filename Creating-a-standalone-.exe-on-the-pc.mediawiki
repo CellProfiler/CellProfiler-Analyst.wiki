@@ -1,3 +1,7 @@
+NOTICE: This page contains build instructions for the CellProfiler-Analyst 2.0 series. For the 3.0 series, run Pyinstaller with the `.spec` files found in the /distribution folder.
+
+-----
+
 * First make sure you've fully updated CPA from GitHub.
 * Since CPA contains dependencies from CellProfiler, clone the CellProfiler repository and follow the instructions [https://github.com/CellProfiler/CellProfiler/wiki/CellProfiler-Developer's-version-installation-for-PC| here] for installing Java, Microsoft compilers, Python and the Python libraries.
 ** Make sure that the JAVA_HOME environment variable is set
