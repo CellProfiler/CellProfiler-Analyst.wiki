@@ -18,6 +18,9 @@ The source code for the CellProfiler project is hosted in Git repositories admin
 
 == Creating/retrieving executables ==
 
+* Release versions (including past versions) are available at [http://www.cellprofileranalyst.org].
+We typically now build on GH Actions, see deprecated instructions below
+When building in GH Actions, note that if you want to build a branch rather than master, you need to a) do the cloning and the checkout in the GH Action and b) then edit the Makefile to get it to skip running those steps. 
+
 * [[Creating a standalone .exe on the PC]] <br>
 * [[Creating a standalone .app on the Mac]] <br>
-* Release versions (including past versions) are available at [http://www.cellprofileranalyst.org].
