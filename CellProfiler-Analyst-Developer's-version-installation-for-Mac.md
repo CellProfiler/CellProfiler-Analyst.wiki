@@ -8,7 +8,7 @@
 
 `brew install mysql`
 
-## Install [OpenJDK](https://openjdk.java.net/) 
+## Install Java - [OpenJDK](https://openjdk.java.net/) 
 
 Find out what version of java is currently being shipped by homebrew
 ```sh
