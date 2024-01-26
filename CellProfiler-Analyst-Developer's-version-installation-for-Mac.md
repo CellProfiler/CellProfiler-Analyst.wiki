@@ -1,4 +1,20 @@
-# The instructions here are for CPA2 only.  CPA3 installation instructions are in progress.
+# Instuctions for CPA3
+
+`brew install pkg-config`
+
+`brew install mysql`
+
+`conda create --name cpa python=3.8`
+
+`conda activate cpa`
+
+`git clone https://github.com/CellProfiler/CellProfiler-Analyst.git`
+
+`cd CellProfiler-Analyst`
+
+`pip install -e .`
+
+# Instructions for CPA2
 
 
 ### Note: We also offer a [vagrant solution] (https://github.com/CellProfiler/metabolism).
