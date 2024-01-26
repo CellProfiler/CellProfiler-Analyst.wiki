@@ -1,12 +1,26 @@
 # Instuctions for CPA3
 
+## Install mysql on system using homebrew
+
+[Install homebrew](https://docs.brew.sh/Installation)
+
 `brew install pkg-config`
 
 `brew install mysql`
 
+## Optionally setup a conda environment
+
 `conda create --name cpa python=3.8`
 
 `conda activate cpa`
+
+If/when using conda, you will need a "framework build" of python. The `python.app` package is such a build. Once installed, to use it, type `pythonw` wherever you would normally type `python`.
+
+`conda install python.app`
+
+# Download CellProfiler-Analyst and install it
+
+Run `git clone` from whatever directory you want the CellProfiler-Analyst source code to live.
 
 `git clone https://github.com/CellProfiler/CellProfiler-Analyst.git`
 
