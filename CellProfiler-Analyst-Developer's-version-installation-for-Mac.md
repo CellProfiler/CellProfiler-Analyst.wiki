@@ -18,7 +18,7 @@ If/when using conda, you will need a "framework build" of python. The `python.ap
 
 `conda install python.app`
 
-# Download CellProfiler-Analyst and install it
+## Download CellProfiler-Analyst and install it
 
 Run `git clone` from whatever directory you want the CellProfiler-Analyst source code to live.
 
