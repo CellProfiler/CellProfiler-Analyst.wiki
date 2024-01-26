@@ -51,6 +51,16 @@ If/when using conda, you will need a "framework build" of python. The `python.ap
 
 `conda install python.app`
 
+## Install Python 3.8
+
+If you would rather not use `conda`, you should make sure that you are using python 3.8.
+
+You can install with homebrew:
+
+`brew install python@3.8`
+
+To use it, you will need type `python3.8 <command>` in the terminal. To use the specific version of `pip` associated with this python version, you will need to type `pip3.8 <command>` in your terminal.
+
 ## Download CellProfiler-Analyst and install it
 
 Run `git clone` from whatever directory you want the CellProfiler-Analyst source code to live.
@@ -59,9 +69,17 @@ Run `git clone` from whatever directory you want the CellProfiler-Analyst source
 
 `cd CellProfiler-Analyst`
 
-`pip install "numpy~=1.24.4"`
+`python -m pip install "numpy~=1.24.4"`
 
-`pip install -e .`
+`python -m pip install -e .`
+
+## Run CellProfiler-Analyst
+
+`python -m CellProfiler-Analyst`
+
+If you used `conda`, remember to use `python.app`, the framework build:
+
+`pythonw -m CellProfiler-Analyst`
 
 # Instructions for CPA2
 
