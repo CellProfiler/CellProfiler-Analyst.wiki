@@ -26,6 +26,8 @@ Run `git clone` from whatever directory you want the CellProfiler-Analyst source
 
 `cd CellProfiler-Analyst`
 
+`pip install "numpy~=1.24.4"`
+
 `pip install -e .`
 
 # Instructions for CPA2
